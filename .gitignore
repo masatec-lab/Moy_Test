@@ -1,0 +1,37 @@
+# ОС
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Зависимости
+node_modules/
+bower_components/
+
+# Сборка и dist
+dist/
+build/
+
+# Логи
+*.log
+
+# Переменные окружения
+.env
+.env.local
+.env.*.local
+
+# Бандлеры
+.parcel-cache/
+.cache/
+
+# Прочее
+*.map
+*.bak
